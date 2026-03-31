@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hệ Thống Bán Tài Khoản Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Trang Bán Tài Khoản Game Gacha</h1>
+      <nav>
+        <button onclick="loadAccounts('')">Tất cả</button>
+        <button onclick="loadAccounts('Wuthering Waves')">
+          Wuthering Waves
+        </button>
+        <button onclick="loadAccounts('Uma Musume')">Uma Musume</button>
+        <button onclick="loadAccounts('Honkai: Star Rail')">
+          Honkai Star Rail
+        </button>
+        <button onclick="loadAccounts('Stella Sora')">Stella Sora</button>
+      </nav>
+    </header>
+    <main>
+      <div id="account-list" class="grid-container"></div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
