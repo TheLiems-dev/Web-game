@@ -1,0 +1,94 @@
+
+================================================================================
+⚙️ CÀI ĐẶT & CHẠY THỬ
+================================================================================
+
+[ YÊU CẦU ]
+- Node.js >= 16.x
+- MySQL (Khuyên dùng trình quản lý DBeaver)
+- VS Code & Extension "Live Server"
+
+1. Khởi tạo Database
+- Mở DBeaver, tạo một Database mới.
+- Chạy (Execute) nội dung file database/init.sql để tạo bảng và chèn data.
+
+2. Chạy Backend
+- Di chuyển vào thư mục backend: 
+  cd backend
+- Cài đặt thư viện: 
+  npm install
+- Khởi động server với nodemon (tự động reload khi sửa code): 
+  nodemon server.js
+
+3. Chạy Frontend
+- Mở thư mục front-end bằng VS Code.
+- Chuột phải vào index.html -> Chọn "Open with Live Server".
+- Trình duyệt sẽ mở tại: http://127.0.0.1:5500
+
+
+================================================================================
+🔑 API OVERVIEW
+================================================================================
+
+- Method: GET
+- Endpoint: /api/accounts
+- Query Params: ?game=Name (Tuỳ chọn)
+- Mô tả: Lấy danh sách tài khoản theo game
+
+
+================================================================================
+🔧 BIẾN MÔI TRƯỜNG
+================================================================================
+
+Để bảo mật thông tin Database, hãy tạo file .env ở thư mục backend/:
+
+PORT=3000
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=*_namcan12345az_*
+DB_NAME=your_database_name
+
+VITE_API_URL=http://localhost:3000
+
+⚠️ KHUYẾN CÁO: Không commit file .env lên Git. Đảm bảo .env đã nằm trong .gitignore.
+
+
+================================================================================
+🔒 SECURITY NOTES
+================================================================================
+
+[x] Tách biệt .env để không lộ password Database lên GitHub.
+[x] API xử lý chuỗi đầu vào để tránh các lỗi truy vấn dữ liệu sai mục đích.
+[x] Cấu hình CORS chỉ chấp nhận request từ cổng 5500 (Frontend) để bảo mật endpoint.
+
+
+================================================================================
+📝 ROADMAP PHÁT TRIỂN
+================================================================================
+
+[x] Thiết kế UI Grid và chức năng lọc động
+[x] Khởi tạo Database SQL và kết nối Backend API
+[ ] 🛒 Tích hợp tính năng Giỏ hàng (Cart) với LocalStorage
+[ ] 🔐 Xây dựng hệ thống Login/Register (Dự kiến dùng JWT + bcrypt)
+[ ] 🛠️ Thêm Admin Panel để CRUD (Thêm/Sửa/Xóa) account trên web
+
+
+================================================================================
+🤝 ĐÓNG GÓP
+================================================================================
+
+Mọi đóng góp đều được hoan nghênh!
+
+1. Fork repo & Tạo branch mới: 
+   git checkout -b feature/your-feature
+2. Commit: 
+   git commit -m "Add new feature"
+3. Push: 
+   git push origin feature/your-feature
+
+
+================================================================================
+👨‍💻 TÁC GIẢ
+================================================================================
+hieuudubai
